@@ -1,0 +1,1294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Roof leak or storm damage in San Antonio? Free same-day inspection from David, the owner of A5 Roofing. 4.9★ Google. GAF Certified Plus. Call (210) 517-1777." />
+<title>Roof Leak? Storm Damage? Free Same-Day Inspection — A5 Roofing San Antonio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --blue-900: #062b5a;
+  --blue-700: #0d5fb8;
+  --blue-600: #1670c4;
+  --blue-500: #1b7bc9;
+  --blue-400: #2a8ed4;
+  --teal: #5ecdde;
+  --orange: #f58220;
+  --orange-bright: #ff8e2d;
+  --orange-dark: #d96d0c;
+  --orange-glow: rgba(245, 130, 32, 0.5);
+  --green: #22c55e;
+  --green-glow: rgba(34, 197, 94, 0.55);
+  --amber: #f59e0b;
+  --red-pain: #dc2626;
+  --navy: #0a2540;
+  --slate: #475569;
+  --slate-soft: #64748b;
+  --paper: #f6f8fb;
+  --paper-2: #eef2f7;
+  --line: #dde3ec;
+  --white: #ffffff;
+  --shadow-card: 0 24px 60px -20px rgba(10, 37, 64, 0.25), 0 8px 16px -8px rgba(10, 37, 64, 0.12);
+  --shadow-soft: 0 4px 14px rgba(10, 37, 64, 0.06);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--white);
+  color: var(--navy);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+
+/* ============ STATUS DOTS ============ */
+.status-dot {
+  width: 9px; height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.is-live .status-dot {
+  background: var(--green);
+  box-shadow: 0 0 0 0 var(--green-glow);
+  animation: livePulse 1.6s infinite;
+}
+.is-offline .status-dot {
+  background: var(--amber);
+}
+.is-live .status-text-live { display: inline; }
+.is-live .status-text-offline { display: none; }
+.is-offline .status-text-live { display: none; }
+.is-offline .status-text-offline { display: inline; }
+
+@keyframes livePulse {
+  0%, 100% { box-shadow: 0 0 0 0 var(--green-glow); }
+  50% { box-shadow: 0 0 0 8px rgba(34, 197, 94, 0); }
+}
+
+/* ============ BUTTONS ============ */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  padding: 16px 26px;
+  font-family: inherit;
+  font-weight: 700; font-size: 16px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  letter-spacing: 0.005em;
+  transition: all 0.18s ease;
+  white-space: nowrap;
+}
+.btn-orange {
+  background: var(--orange);
+  color: var(--white);
+  box-shadow: 0 8px 22px -8px rgba(245, 130, 32, 0.55);
+}
+.btn-orange:hover { background: var(--orange-bright); transform: translateY(-1px); box-shadow: 0 12px 28px -8px rgba(245, 130, 32, 0.65); }
+.btn-large { padding: 22px 36px; font-size: 19px; }
+
+/* ============ HERO ============ */
+.hero {
+  background: linear-gradient(135deg, #0d5fb8 0%, #1b7bc9 40%, #2a8ed4 100%);
+  padding: 28px 26px 80px;
+  position: relative;
+  overflow: hidden;
+  color: var(--white);
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -200px; right: -200px;
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, rgba(94, 205, 222, 0.32) 0%, transparent 60%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: -300px; left: -150px;
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(13, 95, 184, 0.5) 0%, transparent 60%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.hero-top-row {
+  max-width: 1180px;
+  margin: 0 auto 36px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 3;
+}
+.hero-logo {
+  display: inline-flex;
+}
+.hero-logo img {
+  height: 64px;
+  width: auto;
+  display: block;
+}
+
+.hero-inner {
+  max-width: 1180px; margin: 0 auto;
+  display: grid; grid-template-columns: 1.35fr 1fr;
+  gap: 56px; align-items: center;
+  position: relative; z-index: 2;
+}
+.hero-content { min-width: 0; }
+
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 12px;
+  color: var(--teal);
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+.hero-eyebrow::before {
+  content: ''; width: 22px; height: 2px;
+  background: var(--teal);
+}
+
+.hero h1 {
+  font-size: clamp(36px, 4.6vw, 60px);
+  line-height: 1.05;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  margin-bottom: 16px;
+  max-width: 720px;
+}
+
+.hero-sub {
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.86);
+  margin-bottom: 32px;
+  line-height: 1.5;
+  max-width: 540px;
+}
+.hero-sub strong { color: var(--white); font-weight: 700; }
+
+/* MEGA PHONE — the visual anchor */
+.hero-phone-mega {
+  display: inline-flex; align-items: center; gap: 16px;
+  font-size: clamp(40px, 6.4vw, 66px);
+  font-weight: 800;
+  color: var(--orange);
+  letter-spacing: -0.025em;
+  line-height: 1;
+  text-shadow: 0 0 50px rgba(245, 130, 32, 0.45);
+  animation: phoneGlow 2.6s ease-in-out infinite;
+  transition: transform 0.18s;
+  margin-bottom: 18px;
+}
+.hero-phone-mega:hover { transform: scale(1.02); }
+.hero-phone-mega:active { transform: scale(0.99); }
+.hero-phone-mega-icon {
+  width: 56px; height: 56px;
+  background: var(--orange);
+  border-radius: 50%;
+  display: grid; place-items: center;
+  flex-shrink: 0;
+  box-shadow: 0 12px 30px -8px rgba(245,130,32,0.7);
+  animation: iconRing 2.6s ease-in-out infinite;
+}
+.hero-phone-mega-icon svg { width: 24px; height: 24px; stroke: var(--white); }
+@keyframes phoneGlow {
+  0%, 100% { text-shadow: 0 0 50px rgba(245, 130, 32, 0.45); }
+  50% { text-shadow: 0 0 80px rgba(245, 130, 32, 0.85); }
+}
+@keyframes iconRing {
+  0%, 100% { box-shadow: 0 12px 30px -8px rgba(245,130,32,0.7), 0 0 0 0 rgba(245,130,32,0.55); }
+  50% { box-shadow: 0 12px 30px -8px rgba(245,130,32,0.7), 0 0 0 14px rgba(245,130,32,0); }
+}
+
+.hero-live {
+  display: inline-flex; align-items: center; gap: 9px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 22px;
+}
+.hero-live .status-dot { width: 10px; height: 10px; }
+
+/* Slim risk-reversal line — small, single row, dots between */
+.risk-line {
+  display: flex; flex-wrap: wrap;
+  gap: 0 10px;
+  font-size: 13px;
+  color: rgba(255,255,255,0.78);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.risk-line .ri { white-space: nowrap; }
+.risk-line .sep { color: var(--teal); }
+
+/* DAVID — single trust anchor, 4:3 photo + caption below */
+.hero-david {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.hero-david-photo {
+  width: 100%;
+  aspect-ratio: 4/3;
+  border-radius: 14px;
+  background-image: url('david-photo.jpg');
+  background-size: cover;
+  background-position: 38% center;
+  box-shadow: var(--shadow-card);
+}
+.hero-david-caption {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0 2px;
+}
+.hero-david-text {
+  font-size: 15px;
+  color: rgba(255,255,255,0.95);
+  font-weight: 600;
+  line-height: 1.4;
+}
+.hero-david-text strong { color: var(--white); font-weight: 800; }
+.hero-david-status {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--white);
+  align-self: flex-start;
+}
+.hero-david-status .status-dot { width: 9px; height: 9px; }
+
+/* ============ URGENCY TICKER ============ */
+.ticker {
+  background: var(--navy);
+  color: var(--white);
+  padding: 12px 0;
+  overflow: hidden;
+  position: relative;
+  border-top: 2px solid var(--orange);
+}
+.ticker-track {
+  display: flex; gap: 50px;
+  white-space: nowrap;
+  animation: ticker-scroll 38s linear infinite;
+  padding-left: 50px;
+}
+.ticker-item {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+.ticker-item .accent { color: var(--orange); }
+.ticker-item .dot-sep { color: var(--teal); margin: 0 4px; }
+@keyframes ticker-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* ============ TRUST STRIP ============ */
+.trust-strip {
+  background: var(--white);
+  padding: 36px 26px;
+  border-bottom: 1px solid var(--line);
+}
+.trust-inner {
+  max-width: 1280px; margin: 0 auto;
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+.cert-badge {
+  display: flex; align-items: center; gap: 14px;
+  padding: 14px 16px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  transition: border-color 0.18s, transform 0.18s;
+}
+.cert-badge:hover { border-color: var(--blue-400); transform: translateY(-2px); }
+
+/* GAF badge */
+.cert-gaf-mark {
+  width: 56px; height: 56px;
+  background: linear-gradient(135deg, #00529b 0%, #0070c0 100%);
+  color: var(--white);
+  border-radius: 8px;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+}
+.cert-gaf-mark .gaf-letters {
+  font-weight: 900;
+  font-size: 18px;
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+.cert-gaf-mark .gaf-plus {
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin-top: 3px;
+}
+
+/* CertainTeed badge */
+.cert-ct-mark {
+  width: 56px; height: 56px;
+  background: linear-gradient(135deg, #003a70 0%, #005ba1 100%);
+  color: var(--white);
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  font-weight: 900;
+  font-size: 24px;
+  letter-spacing: -0.04em;
+  font-style: italic;
+}
+
+/* BBB A+ badge */
+.cert-bbb-mark {
+  width: 56px; height: 56px;
+  background: linear-gradient(135deg, #00558c 0%, #0077b6 100%);
+  color: var(--white);
+  border-radius: 8px;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.cert-bbb-mark .bbb-letters {
+  font-weight: 900;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  line-height: 1;
+}
+.cert-bbb-mark .bbb-aplus {
+  font-weight: 900;
+  font-size: 18px;
+  margin-top: 2px;
+  line-height: 1;
+}
+
+/* Google badge */
+.cert-google-mark {
+  width: 56px; height: 56px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+}
+.cert-google-mark .g-letter {
+  font-weight: 900;
+  font-size: 22px;
+  background: linear-gradient(135deg, #4285f4 25%, #ea4335 25% 50%, #fbbc04 50% 75%, #34a853 75%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  line-height: 1;
+}
+.cert-google-mark .g-stars {
+  color: #fbbc04;
+  font-size: 9px;
+  letter-spacing: 0.05em;
+  margin-top: 2px;
+}
+
+.cert-text-main {
+  font-weight: 800;
+  font-size: 15px;
+  color: var(--navy);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  margin-bottom: 2px;
+}
+.cert-text-sub {
+  font-size: 12px;
+  color: var(--slate-soft);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+/* ============ WORK GALLERY ============ */
+.work {
+  background: var(--paper);
+  padding: 78px 26px;
+}
+.work-inner { max-width: 1280px; margin: 0 auto; }
+.section-eyebrow {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 12px;
+  color: var(--orange);
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+.section-eyebrow::before {
+  content: ''; width: 22px; height: 2px;
+  background: var(--orange);
+}
+.work-header {
+  display: flex; justify-content: space-between; align-items: end;
+  gap: 30px;
+  margin-bottom: 38px;
+  flex-wrap: wrap;
+}
+.work-header h2 {
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.05;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--navy);
+  max-width: 700px;
+}
+.work-header h2 .accent { color: var(--blue-500); }
+.work-header p {
+  color: var(--slate);
+  font-size: 16px;
+  max-width: 360px;
+}
+
+.work-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.work-card {
+  background: var(--white);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+.work-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-card); }
+.work-card-img {
+  aspect-ratio: 4/3;
+  overflow: hidden;
+  position: relative;
+}
+.work-card-img img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+.work-card:hover .work-card-img img { transform: scale(1.05); }
+.work-card-img-tag {
+  position: absolute;
+  top: 12px; left: 12px;
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(8px);
+  color: var(--navy);
+  padding: 5px 11px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.work-card-body { padding: 20px 22px 22px; }
+.work-card-body h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 5px;
+  letter-spacing: -0.01em;
+}
+.work-card-body p {
+  font-size: 14px;
+  color: var(--slate);
+  line-height: 1.5;
+}
+
+/* ============ REVIEWS ============ */
+.reviews {
+  background: var(--white);
+  padding: 78px 26px;
+}
+.reviews-inner { max-width: 1280px; margin: 0 auto; }
+.reviews-header { text-align: center; margin-bottom: 44px; }
+.reviews-header h2 {
+  font-size: clamp(30px, 4vw, 44px);
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--navy);
+  margin-bottom: 14px;
+}
+.reviews-header h2 .accent { color: var(--blue-500); }
+.reviews-stamp {
+  display: inline-flex; align-items: center; gap: 12px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: 9px 16px;
+  border-radius: 100px;
+  font-size: 13px;
+  margin-top: 6px;
+}
+.reviews-stamp .stars { color: #ffc94a; letter-spacing: 0.04em; font-size: 14px; }
+.reviews-stamp strong { font-weight: 700; color: var(--navy); }
+.reviews-stamp .source { color: var(--slate); font-weight: 500; }
+
+.reviews-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.review {
+  background: var(--paper);
+  padding: 26px 26px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  display: flex; flex-direction: column;
+}
+.review-stars {
+  color: #ffc94a;
+  font-size: 15px;
+  letter-spacing: 0.05em;
+  margin-bottom: 14px;
+}
+.review-body {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--navy);
+  margin-bottom: 20px;
+  flex: 1;
+}
+.review-author {
+  display: flex; align-items: center; gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.review-avatar {
+  width: 40px; height: 40px;
+  background: linear-gradient(135deg, var(--blue-500) 0%, var(--teal) 100%);
+  color: var(--white);
+  border-radius: 50%;
+  display: grid; place-items: center;
+  font-weight: 700;
+  font-size: 15px;
+  flex-shrink: 0;
+}
+.review-meta .name {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--navy);
+}
+.review-meta .source {
+  font-size: 11px;
+  color: var(--slate-soft);
+  letter-spacing: 0.06em;
+  margin-top: 2px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.google-g {
+  display: inline-block;
+  width: 11px; height: 11px;
+  background: conic-gradient(from 0deg, #ea4335 0% 25%, #fbbc04 25% 50%, #34a853 50% 75%, #4285f4 75% 100%);
+  border-radius: 50%;
+  margin-right: 4px;
+  vertical-align: -1px;
+}
+
+/* ============ FAQ ============ */
+.faq {
+  background: var(--paper);
+  padding: 78px 26px;
+}
+.faq-inner { max-width: 820px; margin: 0 auto; }
+.faq-header { text-align: center; margin-bottom: 38px; }
+.faq-header h2 {
+  font-size: clamp(28px, 3.6vw, 42px);
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+.faq-header h2 .accent { color: var(--orange); }
+.faq-header p {
+  color: var(--slate);
+  font-size: 16px;
+  max-width: 540px;
+  margin: 0 auto;
+}
+
+.faq-list { display: flex; flex-direction: column; gap: 10px; }
+.faq-item {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: border-color 0.18s;
+}
+.faq-item[open] { border-color: var(--blue-400); }
+.faq-item summary {
+  padding: 18px 22px;
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--navy);
+  cursor: pointer;
+  list-style: none;
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 16px;
+  letter-spacing: -0.005em;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: '+';
+  font-size: 26px;
+  font-weight: 400;
+  color: var(--blue-500);
+  flex-shrink: 0;
+  line-height: 1;
+  transition: transform 0.2s;
+}
+.faq-item[open] summary::after {
+  content: '–';
+  transform: rotate(0);
+}
+.faq-answer {
+  padding: 0 22px 20px;
+  color: var(--slate);
+  font-size: 15px;
+  line-height: 1.6;
+}
+.faq-answer strong { color: var(--navy); font-weight: 700; }
+
+.faq-cta {
+  margin-top: 28px;
+  text-align: center;
+  font-size: 15px;
+  color: var(--slate);
+}
+.faq-cta strong { color: var(--navy); }
+.faq-cta a {
+  color: var(--orange);
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* ============ FINAL CTA ============ */
+.final {
+  background: linear-gradient(135deg, #062b5a 0%, #0d5fb8 60%, #1b7bc9 100%);
+  padding: 88px 26px;
+  position: relative;
+  overflow: hidden;
+  color: var(--white);
+  text-align: center;
+}
+.final::before {
+  content: '';
+  position: absolute;
+  top: -150px; left: 50%;
+  width: 700px; height: 700px;
+  transform: translateX(-50%);
+  background: radial-gradient(circle, rgba(94, 205, 222, 0.18) 0%, transparent 60%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.final-inner {
+  max-width: 820px; margin: 0 auto;
+  position: relative; z-index: 2;
+}
+.final-eyebrow {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 13px;
+  color: var(--teal);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+.final-eyebrow::before, .final-eyebrow::after {
+  content: ''; width: 26px; height: 1.5px;
+  background: var(--teal);
+}
+.final h2 {
+  font-size: clamp(34px, 4.8vw, 60px);
+  line-height: 1.02;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  margin-bottom: 16px;
+}
+.final h2 .accent { color: var(--teal); }
+.final-sub {
+  font-size: 17px;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 32px;
+  max-width: 540px;
+  margin-left: auto; margin-right: auto;
+}
+.final-phone-btn {
+  display: inline-flex; align-items: center; gap: 16px;
+  background: var(--orange);
+  color: var(--white);
+  padding: 22px 36px;
+  border-radius: 14px;
+  font-weight: 800;
+  font-size: clamp(28px, 4.4vw, 46px);
+  letter-spacing: -0.025em;
+  box-shadow: 0 16px 36px -10px rgba(245, 130, 32, 0.65);
+  transition: all 0.18s;
+  margin-bottom: 18px;
+  animation: phoneGlow 2.6s ease-in-out infinite;
+}
+.final-phone-btn:hover { background: var(--orange-bright); transform: translateY(-2px); }
+.final-phone-icon {
+  width: 50px; height: 50px;
+  background: rgba(255,255,255,0.18);
+  border-radius: 50%;
+  display: grid; place-items: center;
+  flex-shrink: 0;
+}
+.final-phone-icon svg { width: 22px; height: 22px; stroke: var(--white); }
+
+.final-risk-line {
+  display: inline-flex; flex-wrap: wrap; justify-content: center;
+  gap: 0 12px;
+  margin-top: 6px;
+  margin-bottom: 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(255,255,255,0.78);
+  letter-spacing: 0.02em;
+}
+.final-risk-line .ri { white-space: nowrap; }
+.final-risk-line .sep { color: var(--teal); }
+.final-foot {
+  font-size: 13px;
+  color: rgba(255,255,255,0.7);
+  letter-spacing: 0.04em;
+  margin-top: 12px;
+}
+
+/* ============ FOOTER ============ */
+.footer {
+  background: var(--navy);
+  color: rgba(255,255,255,0.7);
+  padding: 32px 26px;
+  font-size: 13px;
+}
+.footer-inner {
+  max-width: 1280px; margin: 0 auto;
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.footer-brand {
+  display: flex; align-items: center; gap: 10px;
+  color: var(--white);
+  font-weight: 800;
+  font-size: 15px;
+}
+.footer-brand .brand-mark { width: 30px; height: 30px; font-size: 12px; }
+.footer-list {
+  display: flex; gap: 20px;
+  flex-wrap: wrap;
+  list-style: none;
+}
+.footer-copy { font-size: 12px; letter-spacing: 0.04em; }
+
+/* ============ MOBILE STICKY ============ */
+.mobile-cta {
+  display: none;
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  background: var(--orange);
+  color: var(--white);
+  padding: 12px 18px;
+  z-index: 200;
+  box-shadow: 0 -6px 24px rgba(0,0,0,0.18);
+  font-weight: 800;
+  font-size: 17px;
+  letter-spacing: -0.005em;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-direction: column;
+  line-height: 1.15;
+}
+.mobile-cta-row { display: flex; align-items: center; gap: 12px; }
+.mobile-cta-icon {
+  width: 32px; height: 32px;
+  background: rgba(255,255,255,0.22);
+  border-radius: 50%;
+  display: grid; place-items: center;
+}
+.mobile-cta-icon svg { width: 16px; height: 16px; stroke: var(--white); }
+.mobile-cta-status {
+  font-size: 11px;
+  font-weight: 600;
+  opacity: 0.92;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  display: inline-flex; align-items: center; gap: 6px;
+}
+.mobile-cta-status .status-dot { width: 7px; height: 7px; }
+
+/* ============ ANIMATIONS ============ */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.hero-eyebrow, .hero h1, .hero-sub, .hero-phone-mega, .hero-live, .risk-line { animation: fadeUp 0.6s ease backwards; }
+.hero-eyebrow { animation-delay: 0.05s; }
+.hero h1 { animation-delay: 0.14s; }
+.hero-sub { animation-delay: 0.26s; }
+.hero-phone-mega { animation-delay: 0.38s; }
+.hero-live { animation-delay: 0.5s; }
+.risk-line { animation-delay: 0.58s; }
+.hero-david { animation: fadeUp 0.7s ease 0.32s backwards; }
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 980px) {
+  .hero-top-row {
+  max-width: 1180px;
+  margin: 0 auto 36px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 3;
+}
+.hero-logo {
+  display: inline-flex;
+}
+.hero-logo img {
+  height: 64px;
+  width: auto;
+  display: block;
+}
+
+.hero-inner { grid-template-columns: 1fr; gap: 36px; }
+  .hero-david-photo { background-position: 40% 30%; aspect-ratio: 16/10; }
+  .hero-top-row { margin-bottom: 28px; }
+  .work-grid { grid-template-columns: 1fr; gap: 18px; }
+  .reviews-grid { grid-template-columns: 1fr; gap: 16px; }
+  .trust-inner { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+}
+
+@media (max-width: 640px) {
+  .brand { font-size: 16px; gap: 8px; }
+  .brand-mark { width: 32px; height: 32px; font-size: 13px; }
+
+  .hero { padding: 40px 18px 60px; }
+  .hero h1 { font-size: 36px; }
+  .hero-sub { font-size: 15px; }
+  .hero-phone-mega { font-size: 38px; gap: 10px; }
+  .hero-phone-mega-icon { width: 44px; height: 44px; }
+  .hero-phone-mega-icon svg { width: 20px; height: 20px; }
+  .risk-line { font-size: 12px; gap: 0 8px; }
+  .hero-david-photo { aspect-ratio: 4/3; }
+  .hero-logo img { height: 52px; }
+
+  .ticker-track { gap: 30px; padding-left: 30px; }
+  .ticker-item { font-size: 11px; }
+
+  .trust-strip { padding: 24px 16px; }
+  .trust-inner { grid-template-columns: 1fr; gap: 10px; }
+  .cert-badge { padding: 12px 14px; }
+
+  .work, .reviews, .faq, .final { padding: 56px 18px; }
+  .work-header { flex-direction: column; align-items: flex-start; }
+  .work-header p { max-width: 100%; }
+
+  .faq-item summary { font-size: 15px; padding: 16px 18px; }
+  .faq-answer { padding: 0 18px 18px; font-size: 14px; }
+
+  .final-phone-btn { font-size: 28px; padding: 18px 24px; gap: 12px; }
+  .final-phone-icon { width: 40px; height: 40px; }
+  .final-phone-icon svg { width: 18px; height: 18px; }
+
+  .footer { padding-bottom: 100px; }
+  .footer-inner { flex-direction: column; align-items: flex-start; gap: 12px; }
+
+  .mobile-cta { display: flex; }
+}
+
+.icon-phone {
+  fill: none; stroke-width: 2.4;
+  stroke-linecap: round; stroke-linejoin: round;
+}
+</style>
+</head>
+<body>
+
+
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-top-row">
+    <a href="#" class="hero-logo" aria-label="A5 Roofing">
+      <img src="a5-logo.png" alt="A5 Roofing" />
+    </a>
+  </div>
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-eyebrow">FREE INSPECTION · SAN ANTONIO, TX</div>
+
+      <h1>Roof leak, storm damage, or missing shingles?</h1>
+
+      <p class="hero-sub">Free, same-day inspection from <strong>David</strong> — the owner of A5 Roofing.</p>
+
+      <a href="tel:2105171777" class="hero-phone-mega" aria-label="Call David at A5 Roofing">
+        <span class="hero-phone-mega-icon">
+          <svg class="icon-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </span>
+        (210) 517-1777
+      </a>
+
+      <div class="hero-live live-status">
+        <span class="status-dot"></span>
+        <span class="status-text-live">David is answering calls right now</span>
+        <span class="status-text-offline">Opens 7AM Mon–Sat</span>
+      </div>
+
+      <div class="risk-line">
+        <span class="ri">✓ 100% Free</span>
+        <span class="sep">·</span>
+        <span class="ri">No Obligation</span>
+        <span class="sep">·</span>
+        <span class="ri">Zero Sales Pressure</span>
+        <span class="sep">·</span>
+        <span class="ri">15-Min Inspection</span>
+      </div>
+    </div>
+
+    <!-- DAVID CARD — wrap photo in <a href="VIDEO_URL"> with a play-icon overlay once a 20-sec selfie video exists -->
+    <div class="hero-david">
+      <div class="hero-david-photo" role="img" aria-label="David Taggart, owner of A5 Roofing"></div>
+      <div class="hero-david-caption">
+        <div class="hero-david-text"><strong>David</strong>, Owner — answers calls personally.</div>
+        <div class="hero-david-status live-status">
+          <span class="status-dot"></span>
+          <span class="status-text-live">Answering calls now</span>
+          <span class="status-text-offline">Opens 7AM Mon–Sat</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== URGENCY TICKER =====
+<div class="ticker">
+  <div class="ticker-track">
+    <span class="ticker-item">⚡ <span class="accent">DAVID IS ANSWERING NOW</span></span>
+    <span class="ticker-item">📞 LIVE CALLS · MON–SAT · 7AM – 9PM</span>
+    <span class="ticker-item">🏠 SAME-DAY INSPECTION SLOTS AVAILABLE</span>
+    <span class="ticker-item">⏱ AVG ANSWER UNDER 30 SECONDS</span>
+    <span class="ticker-item">★ <span class="accent">4.9 STARS · 51+ GOOGLE REVIEWS</span></span>
+    <!-- duplicate for seamless loop -->
+    <span class="ticker-item">⚡ <span class="accent">DAVID IS ANSWERING NOW</span></span>
+    <span class="ticker-item">📞 LIVE CALLS · MON–SAT · 7AM – 9PM</span>
+    <span class="ticker-item">🏠 SAME-DAY INSPECTION SLOTS AVAILABLE</span>
+    <span class="ticker-item">⏱ AVG ANSWER UNDER 30 SECONDS</span>
+    <span class="ticker-item">★ <span class="accent">4.9 STARS · 51+ GOOGLE REVIEWS</span></span>
+  </div>
+</div>
+
+<!-- ===== TRUST STRIP — CERT BADGES ===== -->
+<section class="trust-strip">
+  <div class="trust-inner">
+    <div class="cert-badge">
+      <div class="cert-gaf-mark">
+        <span class="gaf-letters">GAF</span>
+        <span class="gaf-plus">CERTIFIED+</span>
+      </div>
+      <div>
+        <div class="cert-text-main">GAF Certified Plus</div>
+        <div class="cert-text-sub">25-Year Warranty Available</div>
+      </div>
+    </div>
+    <div class="cert-badge">
+      <div class="cert-bbb-mark">
+        <span class="bbb-letters">BBB</span>
+        <span class="bbb-aplus">A+</span>
+      </div>
+      <div>
+        <div class="cert-text-main">BBB Accredited</div>
+        <div class="cert-text-sub">A+ Rating Since 2021</div>
+      </div>
+    </div>
+    <div class="cert-badge">
+      <div class="cert-ct-mark">CT</div>
+      <div>
+        <div class="cert-text-main">CertainTeed</div>
+        <div class="cert-text-sub">Shingle Master Certified</div>
+      </div>
+    </div>
+    <div class="cert-badge">
+      <div class="cert-google-mark">
+        <span class="g-letter">G</span>
+        <span class="g-stars">★★★★★</span>
+      </div>
+      <div>
+        <div class="cert-text-main">4.9 ★ Google</div>
+        <div class="cert-text-sub">51+ Verified Reviews</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WORK GALLERY ===== -->
+<section class="work">
+  <div class="work-inner">
+    <div class="work-header">
+      <div>
+        <div class="section-eyebrow">Recent Work</div>
+        <h2>Built to last.<br>Built to <span class="accent">look good.</span></h2>
+      </div>
+      <p>Real roofs, real Texas homes. Every job documented, every job done right — and zero nails left in your driveway.</p>
+    </div>
+
+    <div class="work-grid">
+      <article class="work-card">
+        <div class="work-card-img">
+          <span class="work-card-img-tag">Shingle</span>
+          <img src="hero-shingle-home.jpg" alt="Architectural shingle roof on a San Antonio home" />
+        </div>
+        <div class="work-card-body">
+          <h3>Architectural Shingle</h3>
+          <p>GAF Timberline HDZ. Class 4 impact-resistant options available. The Texas-tested workhorse.</p>
+        </div>
+      </article>
+
+      <article class="work-card">
+        <div class="work-card-img">
+          <span class="work-card-img-tag">Standing Seam Metal</span>
+          <img src="metal-roof.jpg" alt="Standing seam metal roof installation in the Texas Hill Country" />
+        </div>
+        <div class="work-card-body">
+          <h3>Standing Seam Metal</h3>
+          <p>50-year lifespan. Reflects Texas heat. The premium choice for hill country and ranch-style homes.</p>
+        </div>
+      </article>
+
+      <article class="work-card">
+        <div class="work-card-img">
+          <span class="work-card-img-tag">Repair &amp; Restoration</span>
+          <img src="craftsman-home.jpg" alt="Recently completed roof restoration on Hill Country home" />
+        </div>
+        <div class="work-card-body">
+          <h3>Repair &amp; Restoration</h3>
+          <p>Storm damage, leaks, missing shingles, ridge venting. Honest assessment first — repair only when it makes sense.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REVIEWS ===== -->
+<section class="reviews">
+  <div class="reviews-inner">
+    <div class="reviews-header">
+      <div class="section-eyebrow" style="justify-content: center;">Real Reviews</div>
+      <h2>What San Antonio is <span class="accent">saying.</span></h2>
+      <div class="reviews-stamp">
+        <span class="stars">★★★★★</span>
+        <strong>4.9 / 5.0</strong>
+        ·
+        <span class="source">Verified across 51+ Google reviews</span>
+      </div>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-body">"Working with A5 and Garrett on our new roof has been great. We felt very comfortable with him and <strong>never felt like we were being pressured</strong> into quick decisions. His down to earth personality made A5 the obvious pick over the other companies."</p>
+        <div class="review-author">
+          <div class="review-avatar">RG</div>
+          <div class="review-meta">
+            <div class="name">Rene Garza</div>
+            <div class="source"><span class="google-g"></span>Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-body">"Had some shingles out of place and an ice dam causing a leak. A5 installed my roof 2+ yrs ago. <strong>They came out and fixed it without costing me anything.</strong> Great company!"</p>
+        <div class="review-author">
+          <div class="review-avatar">SF</div>
+          <div class="review-meta">
+            <div class="name">Susan Fogle</div>
+            <div class="source"><span class="google-g"></span>Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-body">"Communication was frequent and timely. Things happened as promised and scheduled. <strong>I have replaced a roof 5 or 6 times in my lifetime</strong> — the experience with A5 Roofing was the best ever."</p>
+        <div class="review-author">
+          <div class="review-avatar">RD</div>
+          <div class="review-meta">
+            <div class="name">Roger Dold</div>
+            <div class="source"><span class="google-g"></span>Google Review</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq">
+  <div class="faq-inner">
+    <div class="faq-header">
+      <div class="section-eyebrow" style="justify-content: center;">Before You Call</div>
+      <h2>Questions, <span class="accent">answered.</span></h2>
+      <p>The most common things people want to know before they pick up the phone.</p>
+    </div>
+
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Will I be pressured to buy a new roof?</summary>
+        <div class="faq-answer">
+          <strong>Never.</strong> David's whole pitch is that he doesn't pitch. Most inspections find minor repairs — not full replacements. If your roof has 5 good years left, we'll tell you that. Zero high-pressure sales. Period.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>What if I don't actually need a new roof?</summary>
+        <div class="faq-answer">
+          <strong>Then you don't get one.</strong> Roughly half of our inspections result in a small repair recommendation or just routine maintenance advice. We make money by being the people you call <em>next</em> time — not by upselling you today.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>How long does the inspection take?</summary>
+        <div class="faq-answer">
+          About <strong>15 to 20 minutes</strong>. We climb the roof, photograph any issues, and walk you through what we found. You get the photos. No commitment to do anything afterward.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>Do you handle insurance claims?</summary>
+        <div class="faq-answer">
+          <strong>Yes — and we're good at it.</strong> David has personally walked customers through claim denials and won full roof replacements. We meet your adjuster on-site, document the damage with industry-standard codes, and fight for what you're owed. It costs you nothing extra.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>How fast can someone come out?</summary>
+        <div class="faq-answer">
+          <strong>Same-day or next-day in most cases.</strong> If you have an active leak, we move you to the front of the line. Call now and we'll tell you the soonest open slot.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>What does the inspection cost?</summary>
+        <div class="faq-answer">
+          <strong>Zero. $0.</strong> Whether you hire us or not. Whether your roof needs work or not. Whether the inspection takes 15 minutes or an hour. Free is free.
+        </div>
+      </details>
+    </div>
+
+    <div class="faq-cta">
+      Still have questions? <a href="tel:2105171777">Call David at (210) 517-1777</a> — he'll answer them.
+    </div>
+  </div>
+</section>
+
+<!-- ===== FINAL CTA ===== -->
+<section class="final">
+  <div class="final-inner">
+    <div class="final-eyebrow">FREE · NO OBLIGATION · NO PRESSURE</div>
+    <h2>Call David now.<br><span class="accent">He's answering.</span></h2>
+    <p class="final-sub">One call. One straight answer about your roof. Same-day inspection slots open.</p>
+
+    <a href="tel:2105171777" class="final-phone-btn">
+      <span class="final-phone-icon">
+        <svg class="icon-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      </span>
+      (210) 517-1777
+    </a>
+
+    <div class="final-risk-line">
+      <span class="ri">✓ 100% Free</span>
+      <span class="sep">·</span>
+      <span class="ri">No Obligation</span>
+      <span class="sep">·</span>
+      <span class="ri">Zero Sales Pressure</span>
+      <span class="sep">·</span>
+      <span class="ri">15-Min Inspection</span>
+    </div>
+
+    <div class="final-foot">SERVING SAN ANTONIO &amp; SURROUNDING AREAS · ENG · ESPAÑOL</div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-label="A5 Roofing logo"></span>
+      A5 ROOFING
+    </div>
+    <ul class="footer-list">
+      <li>GAF Certified Plus</li>
+      <li>BBB A+ Accredited</li>
+      <li>CertainTeed Shingle Master</li>
+    </ul>
+    <div class="footer-copy">© 2026 A5 ROOFING LLC · SAN ANTONIO, TX</div>
+  </div>
+</footer>
+
+<!-- ===== MOBILE STICKY CTA ===== -->
+<a href="tel:2105171777" class="mobile-cta" aria-label="Call David at A5 Roofing">
+  <div class="mobile-cta-row">
+    <span class="mobile-cta-icon">
+      <svg class="icon-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    </span>
+    Call David · (210) 517-1777
+  </div>
+  <div class="mobile-cta-status live-status">
+    <span class="status-dot"></span>
+    <span class="status-text-live">Answering now · Free inspection</span>
+    <span class="status-text-offline">Free inspection · Opens 7AM</span>
+  </div>
+</a>
+
+<!-- ===== LIVE STATUS SCRIPT ===== -->
+<script>
+  // Toggles "live" vs "offline" everywhere — Mon–Sat 7AM–9PM Central
+  (function() {
+    function isOpen() {
+      // Use Central Time (San Antonio) regardless of visitor timezone
+      const opts = { timeZone: 'America/Chicago', hour12: false };
+      const sa = new Date(new Date().toLocaleString('en-US', opts));
+      const day = sa.getDay();   // 0=Sun, 1=Mon, ..., 6=Sat
+      const hour = sa.getHours();
+      return (day >= 1 && day <= 6) && (hour >= 7 && hour < 21);
+    }
+    function refresh() {
+      const open = isOpen();
+      document.querySelectorAll('.live-status').forEach(function(el) {
+        el.classList.toggle('is-live', open);
+        el.classList.toggle('is-offline', !open);
+      });
+    }
+    refresh();
+    setInterval(refresh, 60 * 1000); // re-check every minute
+  })();
+</script>
+
+</body>
+</html>
